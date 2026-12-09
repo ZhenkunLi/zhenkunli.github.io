@@ -531,6 +531,17 @@
     "year": 2026
   },
   {
+    "id": "mssp-h-penn-load-identification",
+    "title": "Heteroscedastic physics-encoded neural network with interpretable inverse-dynamics convolution operators for structural dynamic load identification",
+    "authors": "Xinhao An, Jilin Hou*, Zhenkun Li, Chao Li, Qingxia Zhang, Stefano Mariani",
+    "type": "Journal article",
+    "date": "2026-12-09",
+    "theme": "structural-identification",
+    "details": "<em>Mechanical Systems and Signal Processing</em>, Accepted",
+    "abstract": "Effectively incorporating structural knowledge into neural networks remains a challenge in dynamic load identification. This study proposes a heteroscedastic physics-encoded neural network (H-PENN) that combines explicit inverse-dynamics convolution operators with probabilistic load prediction. First, noncausal convolution kernels are derived from an approximate structural model to reconstruct physically interpretable intermediate states from measured responses. The kernels are embedded as fixed convolutional layers within the network, eliminating the need for a separate external state-reconstruction step and enabling end-to-end inference. Next, the reconstructed states, together with the measured responses, are passed to a lightweight recurrent neural network. Finally, a heteroscedastic probabilistic output head predicts the load mean and variance through training with a Gaussian negative log-likelihood objective, characterizing input-dependent conditional residual uncertainty. Numerical simulations and laboratory experiments are conducted to evaluate the proposed method for random dynamic load identification. The results show that H-PENN achieves a favorable balance between load prediction accuracy and uncertainty quantification, with performance comparable to or slightly better than that of the compared purely data-driven models, while requiring fewer trainable parameters and lower training costs.",
+    "year": 2026
+  },
+  {
     "id": "mssp-review",
     "title": "A comprehensive review of indirect bridge health monitoring",
     "authors": "Zhenkun Li*, Weiwei Lin, Chul-Woo Kim, Maria Pina Limongelli, Eleni Chatzi",
