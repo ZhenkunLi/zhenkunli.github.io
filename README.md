@@ -128,7 +128,7 @@ My work connects structural mechanics with sensing and data analysis, from numer
 - **Z. Li**, W. Lin, Y. Zhang. [Bridge frequency scanning using the contact-point response of an instrumented 3D vehicle: Theory and numerical simulation](https://doi.org/10.1155/2023/3924349). *Structural Control and Health Monitoring*, 3924349, 2023.
 - **Z. Li**, W. Lin, Y. Zhang. [Real-time drive-by bridge damage detection using deep auto-encoder](https://doi.org/10.1016/j.istruc.2022.11.094). *Structures*, 47, 1167-1181, 2023.
 
-The full list of **31 journal articles, 22 conference papers, and 2 preprints**, with abstracts, PDFs, and filters by theme and type, is on the [Publications page](https://zhenkunli.com/publications/).
+The full list of **32 journal articles, 22 conference papers, and 2 preprints**, with abstracts, PDFs, and filters by theme and type, is on the [Publications page](https://zhenkunli.com/publications/).
 
 ## Experience
 
