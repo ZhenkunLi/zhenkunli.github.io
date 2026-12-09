@@ -184,17 +184,6 @@ I advise doctoral research on indirect bridge health monitoring and have supervi
 - 2020 · Excellent Master's Thesis, Dalian University of Technology
 - 2020 · Outstanding Graduate of Liaoning Province
 
-## Gallery
-
-<p align="center">
-  <img src="img/gallery/eugen-ialcce2023.webp" width="24%" alt="With Eugen Brühwiler at IALCCE 2023.">
-  <img src="img/gallery/you-ialcce2023.webp" width="24%" alt="With You Dong at IALCCE 2023.">
-  <img src="img/gallery/catbas-ialcce2023.webp" width="24%" alt="With Necati Catbas at IALCCE 2023.">
-  <img src="img/gallery/evaces2019-3.webp" width="24%" alt="With a colleague at EVACES 2019.">
-  <br>
-  <sub>With Eugen Brühwiler, You Dong, and Necati Catbas at IALCCE 2023 in Milan, and at EVACES 2019 in Nanjing. More photos are in the <a href="https://zhenkunli.com/gallery.html">Gallery</a>.</sub>
-</p>
-
 ## Contact
 
 Interested in structural monitoring, sensing, or data-driven assessment? I am happy to hear from you.
