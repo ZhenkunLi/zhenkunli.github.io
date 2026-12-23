@@ -1,27 +1,35 @@
 ---
 pagetitle: Intelligent Monitoring of Infrastructures
-description: Postdoctoral Researcher at DTU working on structural health monitoring, intelligent sensing, digital twins, and wind turbine operations and maintenance.
+description: IMI Lab (Intelligent Monitoring of Infrastructures), led by Zhenkun Li at DTU. Sensing, modeling, and learning for bridges, wind turbines, and other infrastructure.
 toc: false
 page-layout: full
 ---
 
 ::: {.home-hero}
 ::: {.hero-copy}
-[Intelligent Monitoring of Infrastructures]{.eyebrow}
+[IMI Lab · Intelligent Monitoring of Infrastructures]{.eyebrow}
 
 # Zhenkun Li
 
 [Postdoctoral Researcher]{.hero-role}
 
 [Department of Wind and Energy Systems](https://wind.dtu.dk/en)  
-[Technical University of Denmark](https://www.dtu.dk/english), Denmark
+[Technical University of Denmark](https://www.dtu.dk/english)
+:::
+::: {.hero-portrait}
+![Zhenkun Li](img/zhenkun.jpg){width=340 height=340 fig-alt="Portrait of Zhenkun Li"}
 
-I study how measurements and computational models can reveal the condition of structures. My research brings together **structural dynamics, machine learning, and intelligent sensing** for infrastructure assessment.
+[Roskilde, Denmark]{.portrait-caption}
+:::
+::: {.hero-bio}
+[Sensing. Modeling. Learning.]{.hero-motto}
 
-At DTU, my current work focuses on structural health monitoring, digital twins, computer vision, and predictive maintenance for wind turbines. My wider research spans drive-by bridge monitoring, damage identification, and Bayesian inference.
+At DTU, I work with [Kim Branner](https://orbit.dtu.dk/en/persons/kim-branner/) on structural health monitoring, digital twins, and predictive maintenance for wind turbines. Before that, I was a Research Fellow with [Maria Pina Limongelli](https://www.dabc.polimi.it/en/staff/mariagiuseppina.limongelli) at Politecnico di Milano, Italy, and a postdoctoral researcher with [Weiwei Lin](https://www.aalto.fi/en/people/weiwei-lin) at Aalto University, Finland. I earned my doctorate at Aalto in 2023, and my thesis on monitoring bridges with moving vehicles received a [Dean's Doctoral Dissertation Award](https://www.aalto.fi/en/news/a-view-of-2023-and-cheers-for-its-highlights-at-eng-awards-gala) in 2024.
+
+My research combines measurements, mechanical models, and machine learning to assess the condition of bridges, wind turbines, and other infrastructure. I also serve on the editorial boards of *Nondestructive Testing and Evaluation* and *Advances in Bridge Engineering*, and review for *Mechanical Systems and Signal Processing*, *Automation in Construction*, and other journals.
 
 ::: {.hero-actions}
-[Explore my research](research/index.qmd){.button-primary}
+[Explore our research](research/index.qmd){.button-primary}
 [Download CV ↓](papers/updated_CV.pdf){.button-secondary}
 :::
 
@@ -29,91 +37,164 @@ At DTU, my current work focuses on structural health monitoring, digital twins, 
 [Email](mailto:zhelia@dtu.dk) · [Google Scholar](https://scholar.google.com/citations?user=PrGJZLIAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-1444-6017) · [GitHub](https://github.com/ZhenkunLi) · [LinkedIn](https://www.linkedin.com/in/zhenkun-li/)
 :::
 :::
-::: {.hero-portrait}
-![Zhenkun Li](img/zhenkun.jpg){width=340 height=340 fig-alt="Portrait of Zhenkun Li"}
-
-[Roskilde, Denmark]{.portrait-caption}
-:::
 :::
 
 ::: {.home-research}
 ::: {.section-heading}
-## Research at a glance
+## Research highlights
 
 [All research themes →](research/index.qmd)
 :::
 
 ::: {.research-overview}
-::: {.overview-image}
-![An instrumented scooter and rider on a footbridge during field testing.](img/research/mobile-sensing.webp){width=1575 height=675 fig-alt="An instrumented scooter and rider on a footbridge during field testing."}
-
-[From instrumented vehicles to everyday moving sensors. Field test from Li et al., *Automation in Construction* (2024), Fig. 11.](https://doi.org/10.1016/j.autcon.2024.105587){.image-credit}
-:::
+```{=html}
+<div class="overview-plate">
+  <img src="img/home/sensing-scooter.webp" width="432" height="480" alt="Shared electric scooter used as a moving sensor on footbridges.">
+  <img src="img/home/sensing-footbridge.webp" width="432" height="480" alt="Front view of the monitored footbridge on the University of Twente campus.">
+  <img class="contain" src="img/home/sensing-pedestrian.webp" width="432" height="480" alt="Model of a jumping pedestrian as a sensor on a footbridge.">
+  <img class="contain" src="img/home/modeling-frame.webp" width="432" height="480" alt="Finite-element model of a three-story building divided into substructures.">
+  <img src="img/home/modeling-truss.webp" width="432" height="480" alt="Truss model with damaged members in color.">
+  <img class="contain" src="img/home/modeling-mode-shape.webp" width="432" height="480" alt="Mode shape of a two-span continuous beam from a finite-element model.">
+  <img src="img/home/learning-lab.webp" width="432" height="480" alt="Instrumented scale truck used in laboratory drive-by tests.">
+  <img src="img/home/learning-cnn.webp" width="432" height="480" alt="Time-frequency input and first layers of a two-dimensional convolutional neural network.">
+  <img src="img/home/learning-shap.webp" width="432" height="480" alt="Time-frequency maps beside SHAP maps that explain the network predictions.">
+</div>
+```
 ::: {.theme-list}
-1. [[Mobile sensing & bridge monitoring]{.theme-name} [Vehicles, scooters, pedestrians, and robots as moving sensors for bridges.]{.theme-desc}](research/index.qmd#mobile-sensing)
-2. [[Intelligent damage diagnosis]{.theme-name} [Learning-based methods that link measured vibrations to structural damage.]{.theme-desc}](research/index.qmd#intelligent-diagnostics)
-3. [[Vision & field monitoring]{.theme-name} [Non-contact displacement measurement and monitoring in real conditions.]{.theme-desc}](research/index.qmd#vision-field-monitoring)
-4. [[Structural identification & Bayesian methods]{.theme-name} [Mechanical models combined with measurements and explicit uncertainty.]{.theme-desc}](research/index.qmd#structural-identification)
-5. [[Materials informatics]{.theme-name} [Explainable machine learning for engineering material properties.]{.theme-desc}](research/index.qmd#materials-informatics)
+1. [[Sensing]{.theme-name} [Vehicles, phones, and cameras as sensors]{.theme-tag} [We turn passing vehicles, shared scooters, pedestrians, and cameras into sensors that capture how a structure moves.]{.theme-desc}](research/index.qmd#sensing)
+2. [[Modeling]{.theme-name} [Mechanics that explain the measurements]{.theme-tag} [We link measured vibration to mechanical models, so that a change in the data can be traced to a change in the structure, with the uncertainty made explicit.]{.theme-desc}](research/index.qmd#modeling)
+3. [[Learning]{.theme-name} [Data that reveal the damage]{.theme-tag} [We train and question learning-based methods that detect damage from vibration, and examine when their answers can be trusted.]{.theme-desc}](research/index.qmd#learning)
 :::
 :::
 :::
 
-::: {.home-bottom}
 ::: {.selected-reading}
-## Selected reading
+::: {.section-heading}
+## Selected publications
+
+[All publications →](publications/index.qmd)
+:::
+
+:::: {.paper-columns}
+::: {.paper-column}
+[I · Sensing]{.reading-theme}
 
 ::: {.reading-item}
 [A comprehensive review of indirect bridge health monitoring](publications/index.qmd#pub-mssp-review)
 
-[**Z. Li**, W. Lin, C.-W. Kim, M. P. Limongelli, E. Chatzi]{.reading-authors}
-
-*Mechanical Systems and Signal Processing* · 2026
+**Li, Z.** et al. *Mechanical Systems and Signal Processing* 247, 113918 (2026)
 :::
 
 ::: {.reading-item}
 [Pedestrian-sensed indirect footbridge frequency identification](publications/index.qmd#pub-jsv-zhenkun2026)
 
-[**Z. Li**, S. Ereiz, E. Ozer, A. Malekjafarian, M. P. Limongelli]{.reading-authors}
-
-*Journal of Sound and Vibration* · 2026
+**Li, Z.** et al. *Journal of Sound and Vibration* 641, 119904 (2026)
 :::
+
+::: {.reading-item}
+[Robustness evaluation of phase-based displacement measurement under illumination variation conditions](publications/index.qmd#pub-measurement-2026-sida)
+
+Ai, S. & **Li, Z.** *Measurement* 287, 122441 (2026)
+:::
+
+::: {.reading-item}
+[Temperature effects on strain retrieval using machine learning: A field study](publications/index.qmd#pub-structures-zhenkun-rolands)
+
+**Li, Z.** & Kromanis, R. *Structures* 88, 111949 (2026)
+:::
+:::
+
+::: {.paper-column}
+[II · Modeling]{.reading-theme}
+
+::: {.reading-item}
+[Heteroscedastic physics-encoded neural network with interpretable inverse-dynamics convolution operators for structural dynamic load identification](publications/index.qmd#pub-mssp-h-penn-load-identification)
+
+An, X. et al. *Mechanical Systems and Signal Processing* 264, 115394 (2027)
+:::
+
+::: {.reading-item}
+[Structural damage identification based on estimated additional virtual masses and Bayesian theory](publications/index.qmd#pub-structural)
+
+**Li, Z.**, Hou, J. & Jankowski, Ł. *Structural and Multidisciplinary Optimization* 65, 45 (2022)
+:::
+
+::: {.reading-item}
+[Estimation of virtual masses for structural damage identification](publications/index.qmd#pub-estimation)
+
+Hou, J. et al. *Structural Control and Health Monitoring* 27, e2585 (2020)
+:::
+:::
+
+::: {.paper-column}
+[III · Learning]{.reading-theme}
 
 ::: {.reading-item}
 [Footbridge damage detection using smartphone-recorded responses of micromobility and convolutional neural networks](publications/index.qmd#pub-aic-scooter)
 
-[**Z. Li**, Y. Lan, W. Lin]{.reading-authors}
-
-*Automation in Construction* · 2024
+**Li, Z.**, Lan, Y. & Lin, W. *Automation in Construction* 166, 105587 (2024)
 :::
 
-[All publications →](publications/index.qmd)
+::: {.reading-item}
+[Physics-guided diagnosis framework for bridge health monitoring using raw vehicle accelerations](publications/index.qmd#pub-physics-informed-yifu)
+
+Lan, Y., **Li, Z.** & Lin, W. *Mechanical Systems and Signal Processing* 206, 110899 (2024)
 :::
+
+::: {.reading-item}
+[Real-time drive-by bridge damage detection using deep auto-encoder](publications/index.qmd#pub-real-time)
+
+**Li, Z.**, Lin, W. & Zhang, Y. *Structures* 47, 1167-1181 (2023)
+:::
+
+::: {.reading-item}
+[Prediction of asphalt rheological properties for paving and maintenance assistance using explainable machine learning](publications/index.qmd#pub-fuel-fan)
+
+Zhang, F. et al. *Fuel* 396, 135319 (2025)
+:::
+:::
+::::
+:::
+
+::: {.home-bottom}
 ::: {.recent-updates}
-## Recent updates
+## Latest news
 
 ::: {.update-item}
-[1 October 2026]{.update-date}
+[October 2026]{.update-date}
 
 Joined DTU Wind and Energy Systems as a Postdoctoral Researcher, working on wind turbine operations and maintenance.
 :::
-
 ::: {.update-item}
 [July 2026]{.update-date}
 
 Supervised the team receiving the Audience Prize at the EWSHM Young Researcher Challenge.
 :::
-
 ::: {.update-item}
-[29 January 2026]{.update-date}
+[January 2026]{.update-date}
 
 Our [review of indirect bridge health monitoring](https://doi.org/10.1016/j.ymssp.2026.113918) was published in *Mechanical Systems and Signal Processing*.
 :::
 
-[More news →](news/index.qmd)
+::: {.more-link}
+[View all news →](news/index.qmd)
 :::
 :::
 
-::: {.collaboration-note}
-Interested in structural monitoring, sensing, or data-driven assessment? [Get in touch](mailto:zhelia@dtu.dk).
+::: {.recent-papers}
+## Recent papers
+
+```{=html}
+<section class="paper-slides" aria-label="Recent papers">
+  <div class="slides-track" tabindex="0">
+    <figure><a href="publications/index.html#pub-structures-zhenkun-rolands"><img src="img/home/paper-structures-2026.webp" width="1200" height="677" alt="Side view of the University of Twente campus footbridge."></a><figcaption><b>Temperature effects on a monitored footbridge</b> <span lang="en">Li &amp; Kromanis, Structures (2026), Fig. 2</span></figcaption></figure>
+    <figure><a href="publications/index.html#pub-jsv-zhenkun2026"><img class="contain" src="img/home/paper-jsv-2026.webp" width="900" height="464" alt="Surface plot of response amplitude against frequency and pedestrian damping ratio." loading="lazy"></a><figcaption><b>Footbridge frequencies sensed by pedestrians</b> <span lang="en">Li et al., Journal of Sound and Vibration (2026), Fig. 5</span></figcaption></figure>
+    <figure><a href="publications/index.html#pub-mssp-review"><img class="contain" src="img/home/paper-review-2026.webp" width="1100" height="911" alt="Keyword co-occurrence network of publications on indirect bridge health monitoring." loading="lazy"></a><figcaption><b>Keywords in indirect bridge health monitoring</b> <span lang="en">Li et al., Mechanical Systems and Signal Processing (2026), Fig. 3</span></figcaption></figure>
+    <figure><a href="publications/index.html#pub-aic-scooter"><img class="contain" src="img/home/paper-aic-2024.webp" width="1066" height="800" alt="Shared scooter with two smartphones on a footbridge during field tests." loading="lazy"></a><figcaption><b>Finding footbridge damage with a shared scooter</b> <span lang="en">Li et al., Automation in Construction (2024), Fig. 11</span></figcaption></figure>
+  </div>
+</section>
+```
 :::
+:::
+
+[Figures on this page are from our publications: *Structures* ([2023](https://doi.org/10.1016/j.istruc.2022.11.094), [2026](https://doi.org/10.1016/j.istruc.2026.111949)), *Automation in Construction* ([2024](https://doi.org/10.1016/j.autcon.2024.105587)), *Journal of Bridge Engineering* ([2024](https://doi.org/10.1061/JBENF2.BEENG-6344)), *Journal of Sound and Vibration* ([2026](https://doi.org/10.1016/j.jsv.2026.119904)), *MSSP* ([2026](https://doi.org/10.1016/j.ymssp.2026.113918)), and *SMO* ([2022](https://doi.org/10.1007/s00158-021-03156-y)).]{.figure-credits}

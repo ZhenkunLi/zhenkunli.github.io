@@ -18,7 +18,7 @@ Teaching assistant. Course teacher: Weiwei Lin.
 :::
 
 ::: {.course-item}
-[2022–2025 · Autumn]{.eyebrow}
+[2022-2025 · Autumn]{.eyebrow}
 
 ### Maintenance and Repair of Structures
 
@@ -51,4 +51,4 @@ Teaching assistant. Course teacher: Athanasios Markou.
 
 My supervision spans doctoral, master's, and bachelor's research on indirect bridge monitoring, modal identification, and computer vision.
 
-[See supervised research and collaborations →](../research-team/index.qmd)
+[See the team and supervised research →](../research-team/index.qmd)

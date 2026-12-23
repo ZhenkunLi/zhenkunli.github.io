@@ -1,8 +1,34 @@
 ---
-title: Supervision & collaborators
-subtitle: Shared research across sensing, mechanics, and infrastructure monitoring.
-description: Thesis supervision, the EWSHM Young Researcher Challenge, and international collaborations.
+title: Team
+subtitle: IMI Lab, Intelligent Monitoring of Infrastructures.
+description: Zhenkun Li and the students supervised in structural health monitoring, sensing, and infrastructure assessment.
 ---
+
+::: {.lead-card}
+```{=html}
+<img class="lead-portrait" src="../img/zhenkun.jpg" width="340" height="340" alt="Portrait of Zhenkun Li">
+```
+::: {.lead-text}
+[Zhenkun Li]{.lead-name}
+
+[Postdoctoral Researcher]{.lead-role}
+
+[Department of Wind and Energy Systems](https://wind.dtu.dk/en)
+
+[Technical University of Denmark](https://www.dtu.dk/english)
+
+Frederiksborgvej 399, 4000 Roskilde
+
+[zhelia@dtu.dk](mailto:zhelia@dtu.dk)
+
+[Google Scholar](https://scholar.google.com/citations?user=PrGJZLIAAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-1444-6017) [ResearchGate](https://www.researchgate.net/profile/Zhenkun-Li-3) [LinkedIn](https://www.linkedin.com/in/zhenkun-li/)
+:::
+::: {.lead-note}
+I study how measurements and computational models can reveal the condition of structures. My research brings together structural dynamics, machine learning, and intelligent sensing for infrastructure assessment.
+
+I received my D.Sc. (Tech.) from Aalto University in 2023 and held research positions at Aalto University and Politecnico di Milano before joining DTU. [Full biography and CV](../about/index.qmd)
+:::
+:::
 
 ## Doctoral supervision
 
@@ -30,14 +56,3 @@ I supervised a team working on **data-driven detection of trends and anomalies i
 | Tommaso Panigati | Politecnico di Milano, Italy |
 | Murat Güven | Politecnico di Milano, Italy |
 | Mohsen Rezvani Alile | Politecnico di Milano, Italy |
-
-## International collaborations
-
-| Institution | Research topics |
-|:--|:--|
-| ETH Zurich, Switzerland | Digital twinning, physics-informed deep learning, and satellite-based monitoring. |
-| University College Dublin, Ireland | Crowdsensing, human-based sensing, smartphones, deep learning, and smart cities. |
-| University of Twente, Netherlands | Computer vision, operational and environmental effects, and deep learning. |
-| University of Central Florida, USA | Robotics, computer vision, drive-by monitoring, and latent infrastructure sensing. |
-
-[Explore our related publications →](../publications/index.qmd)

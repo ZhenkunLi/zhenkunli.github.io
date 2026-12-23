@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FONT_DIR = ROOT / "assets/fonts"
 sources = list((ROOT / "assets").glob("*.js")) + list(ROOT.glob("**/*.qmd"))
 text = "".join(path.read_text(encoding="utf-8") for path in sources
-               if ".local-review" not in path.parts and "_site" not in path.parts)
+               if not {".local-review", "_site", "_to_delete"} & set(path.parts))
 characters = "".join(sorted(set(re.findall(r"[\u3000-\u303f\u3400-\u9fff\uf900-\ufaff\uff00-\uffef]", text))))
 user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
 

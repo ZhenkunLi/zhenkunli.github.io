@@ -10,7 +10,6 @@ project:
     - news/index.qmd
     - research-team/index.qmd
     - downloads/index.qmd
-    - gallery.qmd
     - 404.qmd
   pre-render:
     - python scripts/build_publications.py
@@ -18,58 +17,65 @@ project:
     - CNAME
     - .nojekyll
     - img/zhenkun.jpg
-    - img/gallery/
+    - img/home/
     - img/research/
     - papers/
     - assets/favicon.svg
+    - assets/logo.svg
+    - assets/logo-dark.svg
     - assets/publications.js
     - assets/site-language.js
+    - assets/slides.js
     - assets/fonts/
     - "!.local-review/**"
     - "!.Rhistory"
+    - "!_to_delete/**"
 
 website:
-  title: Zhenkun Li
+  title: "IMI Lab | Zhenkun Li"
   site-url: https://zhenkunli.com
-  description: Zhenkun Li's research in structural health monitoring, intelligent sensing, and data-driven infrastructure assessment.
+  description: IMI Lab (Intelligent Monitoring of Infrastructures), led by Zhenkun Li. Sensing, modeling, and learning for structural health monitoring.
   favicon: assets/favicon.svg
   open-graph:
     image: img/zhenkun.jpg
   navbar:
-    title: Zhenkun Li
+    title: IMI Lab
+    logo:
+      light:
+        path: assets/logo.svg
+        alt: "IMI Lab logo: wind turbines, a cable-stayed bridge, and buildings"
+      dark:
+        path: assets/logo-dark.svg
+        alt: "IMI Lab logo: wind turbines, a cable-stayed bridge, and buildings"
     background: light
     collapse-below: lg
     left:
+      - href: index.qmd
+        text: Home
       - href: research/index.qmd
         text: Research
       - href: publications/index.qmd
         text: Publications
-      - href: about/index.qmd
-        text: About & CV
-      - href: teaching/index.qmd
-        text: Teaching
+      - href: research-team/index.qmd
+        text: Team
       - href: news/index.qmd
         text: News
-      - text: More
-        menu:
-          - href: research-team/index.qmd
-            text: Supervision & collaborators
-          - href: downloads/index.qmd
-            text: Resources
-          - href: gallery.qmd
-            text: Gallery
+      - href: teaching/index.qmd
+        text: Teaching
+      - href: about/index.qmd
+        text: About & CV
   search:
     location: navbar
     type: overlay
   page-footer:
-    left: "© 2026 Zhenkun Li · Intelligent Monitoring of Infrastructures"
+    left: "© 2026 Zhenkun Li · IMI Lab, Intelligent Monitoring of Infrastructures"
     right:
       - text: Contact
         href: mailto:zhelia@dtu.dk
       - text: GitHub
         href: https://github.com/ZhenkunLi
-      - text: Design inspiration
-        href: https://robjhyndman.com/
+      - text: Resources
+        href: downloads/index.qmd
 
 format:
   html:

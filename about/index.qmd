@@ -22,32 +22,32 @@ My research spans structural dynamics, drive-by inspection, damage identificatio
 
 | Period | Position |
 |:--|:--|
-| Oct 2026–present | **Postdoctoral Researcher**, Technical University of Denmark, Roskilde. With Kim Branner. SHM, digital twins, computer vision, and wind turbine operations and predictive maintenance. |
-| Dec 2025–Sep 2026 | **Research Fellow**, Politecnico di Milano, Milan. With Maria Pina Limongelli. Crowdsensing, satellite-based monitoring, computer vision, value of information, and digital twins. |
-| Nov 2023–Nov 2025 | **Postdoctoral Researcher**, Aalto University, Espoo. With Weiwei Lin. SHM, vehicle scanning methods, machine learning, robotics, digital twins, and computer vision. |
-| Apr–Sep 2021 | **Structural Algorithm Engineer**, Beijing Smartbow Information Technology Co., Ltd., Beijing. SHM and operational modal analysis algorithms in Python and MATLAB. |
-| Jul 2020–Mar 2021 | **Structural Engineer**, TCDRI, Sinoma International Co., Ltd., Tianjin. Structural design and Revit development. |
+| Oct 2026 - present | **Postdoctoral Researcher**, Technical University of Denmark, Roskilde. With Kim Branner. SHM, digital twins, computer vision, and wind turbine operations and predictive maintenance. |
+| Dec 2025 - Sep 2026 | **Research Fellow**, Politecnico di Milano, Milan. With Maria Pina Limongelli. Crowdsensing, satellite-based monitoring, computer vision, value of information, and digital twins. |
+| Nov 2023 - Nov 2025 | **Postdoctoral Researcher**, Aalto University, Espoo. With Weiwei Lin. SHM, vehicle scanning methods, machine learning, robotics, digital twins, and computer vision. |
+| Apr - Sep 2021 | **Structural Algorithm Engineer**, Beijing Smartbow Information Technology Co., Ltd., Beijing. SHM and operational modal analysis algorithms in Python and MATLAB. |
+| Jul 2020 - Mar 2021 | **Structural Engineer**, TCDRI, Sinoma International Co., Ltd., Tianjin. Structural design and Revit development. |
 
 ## Education
 
 ::: {.education-item}
 ### D.Sc. (Tech.), Civil Engineering
 
-**Aalto University**, Finland · October 2021–October 2023  
+**Aalto University**, Finland · October 2021 - October 2023  
 Supervisor: Weiwei Lin. Thesis: *Bridge health condition assessment using instrumented moving vehicles* (with distinction).
 :::
 
 ::: {.education-item}
 ### M.Eng., Structural Engineering
 
-**Dalian University of Technology**, China · September 2017–June 2020  
+**Dalian University of Technology**, China · September 2017 - June 2020  
 Supervisor: Jilin Hou. Thesis: *Additional Virtual Mass Damage Identification Method Based on Narrow Band Frequency Responses* (with distinction).
 :::
 
 ::: {.education-item}
 ### B.Eng., Civil Engineering
 
-**Qingdao University of Technology**, China · September 2013–June 2017  
+**Qingdao University of Technology**, China · September 2013 - June 2017  
 Diploma thesis: *Architecture and structural design of HOTEL SWAN LAKE at Changdao*.
 :::
 
@@ -82,7 +82,7 @@ Grant evaluation for internal research grants funded by Ajman University's Deans
 - Society for Civil Structural Health Monitoring (SCSHM), full member.
 - IABSE, [Task Group 5.7: Digital Twins on Existing Bridges](https://www.iabse.org/TG5.7).
 
-## Awards & honours
+## Awards & honors
 
 | Year | Recognition |
 |:--|:--|
@@ -100,7 +100,7 @@ Grant evaluation for internal research grants funded by Ajman University's Deans
 ## Methods & technical skills
 
 **Programming and analysis:** Python (scikit-learn, PyTorch), MATLAB, R, Julia, Octave.  
-**Numerical modelling:** ANSYS and Abaqus.  
+**Numerical modeling:** ANSYS and Abaqus.  
 **CAD and BIM:** Revit and SOLIDWORKS.  
 **Research tools:** LaTeX, MS Office, OriginLab, Illustrator, Inkscape, Photoshop, and CorelDRAW.  
 **Languages:** Chinese (native), English (C1), and German (beginner).

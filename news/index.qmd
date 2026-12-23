@@ -1,18 +1,18 @@
 ---
 title: News & activities
 subtitle: Research updates, invited talks, and academic events.
-description: News, invited lectures, and conference organisation by Zhenkun Li.
+description: News, invited lectures, and conference organization by Zhenkun Li.
 ---
 
 ## Upcoming sessions in 2027
 
-I am organising the following sessions:
+I am organizing the following sessions:
 
 | Event | Session |
 |:--|:--|
-| **WESC 2027**, Copenhagen, Denmark · 29 June–2 July | Digital Twins for Health Monitoring and Management: Sensing, Hybrid Modelling and Predictive O&M. |
-| **EVACES 2027**, Perugia, Italy · 7–10 September | Mobile and indirect sensing for scalable bridge health monitoring. |
-| **IALCCE 2027**, Tokyo, Japan · 18–21 October | Crowdsensing for Scalable Life-Cycle Infrastructure Monitoring. |
+| **WESC 2027**, Copenhagen, Denmark · 29 June - 2 July | Digital Twins for Health Monitoring and Management: Sensing, Hybrid Modelling and Predictive O&M. |
+| **EVACES 2027**, Perugia, Italy · 7-10 September | Mobile and indirect sensing for scalable bridge health monitoring. |
+| **IALCCE 2027**, Tokyo, Japan · 18-21 October | Crowdsensing for Scalable Life-Cycle Infrastructure Monitoring. |
 
 ## 2026
 
@@ -128,7 +128,7 @@ The paper  ["High-Fidelity Time-Series Data Synthesis based on Finite Element Si
 
 ### July 2-6, 2023
 
-I am attending [IALCCE 2023](https://ialcce2023.org/) in Milano, Italy. More pictures can be found [HERE](../gallery.qmd). Thanks, all friends, for the interesting topics and nice dinner.
+I am attending [IALCCE 2023](https://ialcce2023.org/) in Milano, Italy. Thanks, all friends, for the interesting topics and nice dinner.
 
 :::
 
@@ -168,18 +168,18 @@ Zhenkun Li was awarded an incentive grant in [Fabian and Jaakko Ahvenainen Found
 | 14 Dec 2023 | **Structural health monitoring for bridges based on vehicle responses.** Chang'an Scholar Forum, Chang'an University, China. |
 | 25 May 2023 | **Towards smart cities: indirect bridge health monitoring using responses of passing vehicles.** Research Breakfast, Aalto University, Finland. |
 
-## Conference & workshop organisation
+## Conference & workshop organization
 
-Sessions and mini-symposia I have organised:
+Sessions and mini-symposia I have organized:
 
 | Event | Session or activity |
 |:--|:--|
-| **SMAR 2026**, Dresden, Germany · 26–28 Aug | Crowdsourced and indirect approaches to Structural Health Monitoring. |
-| **WCSCM 2026**, Sheffield, UK · 19–22 Jul | Advances in Modeling and Data-driven Techniques in Vibration-based Structural Monitoring. |
-| **IABMAS 2026**, Orlando, USA · 7–10 Jul | Repurposing Urban Data Streams for Scalable Infrastructure Health Monitoring; Recent Advances in Artificial Intelligence and Computer Vision for Bridge Health Monitoring. |
-| **EMI 2026**, Boulder, USA · 2–5 Jun | Repurposing Urban Data Streams for Scalable Infrastructure Monitoring; Towards Autonomous Resilience: Generative AI and Agentic Workflows for Infrastructure Systems. |
+| **SMAR 2026**, Dresden, Germany · 26-28 Aug | Crowdsourced and indirect approaches to Structural Health Monitoring. |
+| **WCSCM 2026**, Sheffield, UK · 19-22 Jul | Advances in Modeling and Data-driven Techniques in Vibration-based Structural Monitoring. |
+| **IABMAS 2026**, Orlando, USA · 7-10 Jul | Repurposing Urban Data Streams for Scalable Infrastructure Health Monitoring; Recent Advances in Artificial Intelligence and Computer Vision for Bridge Health Monitoring. |
+| **EMI 2026**, Boulder, USA · 2-5 Jun | Repurposing Urban Data Streams for Scalable Infrastructure Monitoring; Towards Autonomous Resilience: Generative AI and Agentic Workflows for Infrastructure Systems. |
 | **EUROSTRUCT 2025**, Dublin, Ireland · Sep | Advances in Vibration-based Structural Health Monitoring for Bridge Structures; Innovations in Structural Health Monitoring and Management towards Climate Resilient Transport Infrastructure. |
 | **SHMII 2025**, Graz, Austria · Sep | Structural Health Monitoring of Transport Infrastructures using Drive-by Monitoring; Structural Health Monitoring of Intelligent Civil Infrastructure using Fibre Optic Sensing. |
-| **EMI 2025-IC**, Beijing, China · 17–20 Jul | Advances in Fiber optic sensing for intelligent Structural Health Monitoring. |
-| **EVACES 2025**, Porto, Portugal · 2–4 Jul | Indirect Structural Health Monitoring (iSHM) of transportation infrastructures using responses of passing vehicles. |
+| **EMI 2025-IC**, Beijing, China · 17-20 Jul | Advances in Fiber optic sensing for intelligent Structural Health Monitoring. |
+| **EVACES 2025**, Porto, Portugal · 2-4 Jul | Indirect Structural Health Monitoring (iSHM) of transportation infrastructures using responses of passing vehicles. |
 | **Workshop**, Espoo, Finland · Dec 2024 | Advancing bridge sustainability: workshop on long-term indirect monitoring. |

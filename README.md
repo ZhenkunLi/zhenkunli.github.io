@@ -7,7 +7,7 @@
 <h1 align="center">Zhenkun Li</h1>
 
 <p align="center">
-  <em>Intelligent Monitoring of Infrastructures</em>
+  <b>IMI Lab</b> · <em>Intelligent Monitoring of Infrastructures</em>
   <br>
   Postdoctoral Researcher · <a href="https://wind.dtu.dk/en">DTU Wind and Energy Systems</a> · <a href="https://www.dtu.dk/english">Technical University of Denmark</a>
   <br>
@@ -26,9 +26,10 @@
 <p align="center">
   <a href="https://zhenkunli.com/research/">Research</a> ·
   <a href="https://zhenkunli.com/publications/">Publications</a> ·
-  <a href="https://zhenkunli.com/about/">About & CV</a> ·
-  <a href="https://zhenkunli.com/teaching/">Teaching</a> ·
+  <a href="https://zhenkunli.com/research-team/">Team</a> ·
   <a href="https://zhenkunli.com/news/">News</a> ·
+  <a href="https://zhenkunli.com/teaching/">Teaching</a> ·
+  <a href="https://zhenkunli.com/about/">About & CV</a> ·
   <a href="https://zhenkunli.com/papers/updated_CV.pdf">Download CV</a>
 </p>
 
@@ -41,7 +42,7 @@ I study how measurements and computational models can reveal the condition of st
 I am a Postdoctoral Researcher at [DTU Wind and Energy Systems](https://wind.dtu.dk/en), where I work with Kim Branner on structural health monitoring, digital twins, computer vision, and predictive maintenance for wind turbines. Before joining DTU in October 2026, I held research positions at Politecnico di Milano and Aalto University. I received my D.Sc. (Tech.) in Civil Engineering from Aalto University in 2023. My doctoral thesis, [*Bridge health condition assessment using instrumented moving vehicles*](https://aaltodoc.aalto.fi/handle/123456789/123671), received the Dean's Doctoral Dissertation Award.
 
 <p align="center">
-  <a href="https://zhenkunli.com/research/#mobile-sensing">
+  <a href="https://zhenkunli.com/research/#sensing">
     <img src="img/research/mobile-sensing.webp" width="88%" alt="A smartphone-instrumented shared scooter and its rider on a footbridge during field testing.">
   </a>
   <br>
@@ -55,67 +56,41 @@ My work connects structural mechanics with sensing and data analysis, from numer
 <table>
   <tr>
     <td width="320" align="center">
-      <a href="https://zhenkunli.com/research/#mobile-sensing"><img src="img/research/mobile-sensing-vehicle-model.webp" width="300" alt="A three-dimensional vehicle model with body, suspension, wheels, and bridge contact points."></a>
-      <br><sub>Li et al., <em>SCHM</em> (2023), Fig. 1</sub>
+      <a href="https://zhenkunli.com/research/#sensing"><img src="img/research/vision-field-monitoring-field.webp" width="300" alt="The University of Twente campus footbridge used for field monitoring."></a>
+      <br><sub>Li & Kromanis, <em>Structures</em> (2026), Fig. 2</sub>
     </td>
     <td>
-      <b>I · <a href="https://zhenkunli.com/research/#mobile-sensing">Mobile sensing & bridge monitoring</a></b>
+      <b><a href="https://zhenkunli.com/research/#sensing">Sensing</a></b> · mobile and vision-based measurement
       <br><br>
-      Can a passing vehicle reveal the condition of a bridge? I use instrumented vehicles, shared scooters, pedestrians, and robots as moving sensors, and study frequency and mode-shape identification, contact-point responses, and crowdsensing under realistic vehicle dynamics and road roughness.
+      Can a passing vehicle reveal the condition of a bridge? I use instrumented vehicles, shared scooters, pedestrians, and robots as moving sensors. Cameras add non-contact displacement measurement, and field monitoring shows how temperature and other environmental effects shape the data.
       <br><br>
       <sub>Key reading: <a href="https://doi.org/10.1016/j.ymssp.2026.113918">A comprehensive review of indirect bridge health monitoring</a> (MSSP, 2026)</sub>
     </td>
   </tr>
   <tr>
     <td width="320" align="center">
-      <a href="https://zhenkunli.com/research/#intelligent-diagnostics"><img src="img/research/intelligent-diagnostics.webp" width="300" alt="Workflow linking vehicle accelerations, short-time Fourier transforms, and a deep auto-encoder."></a>
-      <br><sub>Li et al., <em>Structures</em> (2023), Fig. 1</sub>
-    </td>
-    <td>
-      <b>II · <a href="https://zhenkunli.com/research/#intelligent-diagnostics">Intelligent damage diagnosis</a></b>
-      <br><br>
-      Learning-based methods that connect measured vibration responses to structural damage, including convolutional neural networks, auto-encoders, signal-processing features, and physics-guided diagnosis. Related work examines synthetic training data, interpretability, and the vulnerability of learning-based monitoring systems.
-      <br><br>
-      <sub>Key reading: <a href="https://doi.org/10.1016/j.istruc.2022.11.094">Real-time drive-by bridge damage detection using deep auto-encoder</a> (Structures, 2023)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center">
-      <a href="https://zhenkunli.com/research/#vision-field-monitoring"><img src="img/research/vision-field-monitoring.webp" width="300" alt="Camera, moving column, shaker, laser displacement sensor, and LED illumination in a laboratory setup."></a>
-      <br><sub>Ai & Li, <em>Measurement</em> (2026), Fig. 3</sub>
-    </td>
-    <td>
-      <b>III · <a href="https://zhenkunli.com/research/#vision-field-monitoring">Vision & field monitoring</a></b>
-      <br><br>
-      Cameras offer a non-contact way to measure structural displacement. I work on phase-based measurement, Gabor-wavelet parameter selection, and robustness under changing illumination, as well as on how temperature and other environmental effects shape field monitoring data.
-      <br><br>
-      <sub>Key reading: <a href="https://doi.org/10.1016/j.istruc.2026.111949">Temperature effects on strain retrieval using machine learning: A field study</a> (Structures, 2026)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center">
-      <a href="https://zhenkunli.com/research/#structural-identification"><img src="img/research/structural-identification-experiment.webp" width="150" alt="A three-story experimental frame with a modal hammer, sensor, and substructure annotations."></a>
+      <a href="https://zhenkunli.com/research/#modeling"><img src="img/research/structural-identification-experiment.webp" width="150" alt="A three-story experimental frame with a modal hammer, sensor, and substructure annotations."></a>
       <br><sub>Li et al., <em>SMO</em> (2022), Fig. 18</sub>
     </td>
     <td>
-      <b>IV · <a href="https://zhenkunli.com/research/#structural-identification">Structural identification & Bayesian methods</a></b>
+      <b><a href="https://zhenkunli.com/research/#modeling">Modeling</a></b> · structural identification and Bayesian inference
       <br><br>
-      Virtual mass modification, modal information, data fusion, and Bayesian inference to infer structural condition. This work combines mechanical models with measured responses and an explicit treatment of uncertainty, with related studies on bridge dynamics, cable interactions, and influence-line identification.
+      Virtual mass modification, modal information, data fusion, and Bayesian inference to infer structural condition, with an explicit treatment of uncertainty. Related studies address vehicle-bridge interaction, cable interactions, and influence-line and load identification.
       <br><br>
       <sub>Key reading: <a href="https://doi.org/10.1007/s00158-021-03156-y">Structural damage identification based on estimated additional virtual masses and Bayesian theory</a> (SMO, 2022)</sub>
     </td>
   </tr>
   <tr>
     <td width="320" align="center">
-      <a href="https://zhenkunli.com/research/#materials-informatics"><img src="img/research/materials-informatics.webp" width="300" alt="Integrated workflow combining stochastic multiscale modeling, uncertainty sampling, XGBoost, and explainable machine learning."></a>
-      <br><sub>Liu et al., <em>Composite Structures</em> (2025), Fig. 2</sub>
+      <a href="https://zhenkunli.com/research/#learning"><img src="img/research/intelligent-diagnostics.webp" width="300" alt="Workflow linking vehicle accelerations, short-time Fourier transforms, and a deep auto-encoder."></a>
+      <br><sub>Li et al., <em>Structures</em> (2023), Fig. 1</sub>
     </td>
     <td>
-      <b>V · <a href="https://zhenkunli.com/research/#materials-informatics">Materials informatics</a></b>
+      <b><a href="https://zhenkunli.com/research/#learning">Learning</a></b> · damage diagnosis and explainable AI
       <br><br>
-      In collaborative work, I apply explainable machine learning to engineering material properties, from multiscale thermal-conductivity modeling of polymer nanocomposites to the prediction of asphalt rheological properties for paving and maintenance.
+      Learning-based methods that connect measured vibration to structural damage, including convolutional neural networks, auto-encoders, and physics-guided diagnosis. Related work examines synthetic training data, interpretability, and the vulnerability of learning-based monitoring, and applies explainable machine learning to engineering materials.
       <br><br>
-      <sub>Key reading: <a href="https://doi.org/10.1016/j.compstruct.2025.119292">Multiscale thermal-conductivity modeling with uncertainty quantification</a> (Composite Structures, 2025)</sub>
+      <sub>Key reading: <a href="https://doi.org/10.1016/j.istruc.2022.11.094">Real-time drive-by bridge damage detection using deep auto-encoder</a> (Structures, 2023)</sub>
     </td>
   </tr>
 </table>
@@ -162,11 +137,11 @@ In 2027, I am organizing the following sessions:
 
 More updates are on the [News page](https://zhenkunli.com/news/).
 
-## Teaching, supervision, and collaboration
+## Teaching and supervision
 
 I have served as a teaching assistant in the Department of Civil Engineering at Aalto University for *Maintenance and Repair of Structures* (2022-2025), *Sustainability and Circular Economy in Civil Engineering* (2025), and *Fundamentals of Structural Design* (2021).
 
-I advise doctoral research on indirect bridge health monitoring and have supervised master's and bachelor's theses on modal identification, vehicle-bridge interaction, and computer vision. I collaborate with researchers at ETH Zurich, University College Dublin, the University of Twente, and the University of Central Florida. See [Supervision & collaborators](https://zhenkunli.com/research-team/).
+I advise doctoral research on indirect bridge health monitoring and have supervised master's and bachelor's theses on modal identification, vehicle-bridge interaction, and computer vision. See the [Team page](https://zhenkunli.com/research-team/).
 
 ## Service and honors
 
@@ -202,7 +177,9 @@ This repository holds the source of [zhenkunli.com](https://zhenkunli.com). The 
 
 - Page content lives in the `.qmd` files, and navigation and the footer in `_quarto.yml`.
 - Publications are maintained in `data/publications.json`, with PDFs in `papers/`.
-- Styles are in `theme.scss`, `theme-dark.scss`, and `styles.css`.
+- Research themes are defined once in `data/themes.json`: `sensing`, `modeling`, and `learning`.
+- Styles are in `theme.scss`, `theme-dark.scss`, and `styles.css`. The page width is the `--page` value at the top of `styles.css`.
+- Home page pictures are in `img/home/`. They are cropped from figures in our papers, and the source papers are credited at the bottom of the home page.
 
 To preview locally on Windows, run `.\preview.ps1`. On other systems:
 
@@ -215,4 +192,4 @@ quarto preview --host 127.0.0.1 --port 4273 --no-browser --no-render
 
 </details>
 
-<p align="center"><sub>© 2026 Zhenkun Li · Intelligent Monitoring of Infrastructures</sub></p>
+<p align="center"><sub>© 2026 Zhenkun Li · IMI Lab, Intelligent Monitoring of Infrastructures</sub></p>

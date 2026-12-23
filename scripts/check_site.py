@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_site"
 PAGES = ["index.html", "about/index.html", "research/index.html", "publications/index.html",
          "teaching/index.html", "news/index.html", "research-team/index.html",
-         "downloads/index.html", "gallery.html", "404.html"]
+         "downloads/index.html", "404.html"]
 
 class Page(HTMLParser):
     def __init__(self, path):
