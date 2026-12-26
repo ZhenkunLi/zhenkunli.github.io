@@ -28,7 +28,7 @@ I have joined [Department of Wind and Energy Systems (DTU Wind)](https://wind.dt
 
 ### July 2026
 
-The team I supervised received the **Audience Prize (€3,000)** at the **EWSHM 2026 Young Researcher Challenge**, working on data-driven detection of trends and anomalies in civil engineering applications. [Team members and supervision](../research-team/index.qmd#ewshm-2026-young-researcher-challenge).
+The team I supervised received the **Audience Prize (€3,000)** at the **EWSHM 2026 Young Researcher Challenge**, working on data-driven detection of trends and anomalies in civil engineering applications.
 
 :::
 

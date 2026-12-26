@@ -44,15 +44,3 @@ I received my D.Sc. (Tech.) from Aalto University in 2023 and held research posi
 
 - **Xinyue Li** — *Time-Varying Characteristic Analysis of Vehicle-Bridge Interaction System Frequencies: A Literature Review*.
 - **Mikko Ihamäki** — *Review of semantic segmentation for crack images in SHM*.
-
-## EWSHM 2026 Young Researcher Challenge
-
-I supervised a team working on **data-driven detection of trends and anomalies in civil engineering applications**. The team received the **Audience Prize (€3,000)**.
-
-| Team member | Institution |
-|:--|:--|
-| Liv Breivik | KTH Royal Institute of Technology, Sweden |
-| Amir Zare Beiranvand | Politecnico di Bari, Italy |
-| Tommaso Panigati | Politecnico di Milano, Italy |
-| Murat Güven | Politecnico di Milano, Italy |
-| Mohsen Rezvani Alile | Politecnico di Milano, Italy |
